@@ -50,4 +50,5 @@ studio/node_modules
 studio/dist
 studio/.sanity
 
-/revista-upload/
+/revista-upload/*
+!/revista-upload/revista-2026-12.json

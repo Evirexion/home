@@ -28,6 +28,24 @@ export interface Edition {
  */
 export const EDITIONS: Edition[] = [
   {
+    slug: "2026-12",
+    number: "003",
+    title: "La Navidad se mueve sin gasolina",
+    month: "Diciembre 2026",
+    pages: 50,
+    previewPages: 10,
+    width: 1100,
+    height: 1556,
+    highlights: [
+      "Noviembre: más de la mitad de los carros nuevos, eléctricos o híbridos",
+      "Navidad en eléctrico: metro, tranvía y cable",
+      "2026 en cifras",
+      "2027: lo que viene",
+      "¿Dónde cargo hoy? Las estaciones de Bogotá",
+      "Guía de precios: 393 vehículos",
+    ],
+  },
+  {
     slug: "2026-11",
     number: "002",
     title: "Colombia acelera",
